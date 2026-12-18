@@ -362,7 +362,7 @@
     { "name": "台安藥局-廣東店", "address": "屏東縣屏東市廣東路623號", "tel": "08-7363988", "city": "屏東縣", "district": "屏東市" },
     { "name": "台安藥局-林森店", "address": "屏東縣屏東市林森路99號", "tel": "08-7327071", "city": "屏東縣", "district": "屏東市" },
     { "name": "台安藥局-崇蘭店", "address": "屏東縣屏東市廣東路1490號", "tel": "08-7327225", "city": "屏東縣", "district": "屏東市" },
-    { "name": "台安藥局-驛站店", "address": "屏東縣潮州鎮新榮里信義路111號", "tel": "08-7896006", "city": "屏東縣", "district": "潮州鎮" }
+    { "name": "台安藥局-驛站店", "address": "屏東縣潮州鎮新榮里信義路111號", "tel": "08-7896006", "city": "屏東縣", "district": "潮州鎮" },
     { "name": "agapebaby-遠東SOGO 台北忠孝館", "address": "台北市大安區忠孝東路四段45號5樓", "tel": "02-27790615", "city": "台北市", "district": "大安區" },
     { "name": "agapebaby-新光三越信義新天地A8", "address": "台北市信義區松高路12號4樓", "tel": "02-27225759", "city": "台北市", "district": "信義區" },
     { "name": "agapebaby-新光三越台北站前", "address": "台北市中正區忠孝西路一段66號8樓", "tel": "02-23119557", "city": "台北市", "district": "中正區" },
@@ -383,5 +383,5 @@
     { "name": "agapebaby-高雄大遠百", "address": "高雄市苓雅區三多四路21號6樓", "tel": "07-3389077", "city": "高雄市", "district": "苓雅區" },
     { "name": "agapebaby-義享天地", "address": "高雄市鼓山區大順一路115號5樓 A館", "tel": "07-5509430", "city": "高雄市", "district": "鼓山區" },
     { "name": "agapebaby-漢神巨蛋購物廣場", "address": "高雄市左營區博愛二路777號6樓", "tel": "07-5226510", "city": "高雄市", "district": "左營區" },
-    { "name": "agapebaby-高雄夢時代購物中心", "address": "高雄市前鎮區中華五路789號5樓", "tel": "07-9703699", "city": "高雄市", "district": "前鎮區" },
+    { "name": "agapebaby-高雄夢時代購物中心", "address": "高雄市前鎮區中華五路789號5樓", "tel": "07-9703699", "city": "高雄市", "district": "前鎮區" }
 ]
